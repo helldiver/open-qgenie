@@ -1,0 +1,25 @@
+# Derived artifacts — regenerable from source/ via tools/ (decrypt.py,
+# extract_firmware.py, repack.py). ~81 MB of firmware images, carved kernels,
+# and extracted root filesystems; not tracked.
+extracted/
+
+# Python / macOS cruft
+__pycache__/
+*.pyc
+.DS_Store
+
+# Vendor firmware inputs & derived images — QNAP proprietary (.bin/.bix/.zip)
+# + copyrighted PDF + repacked outputs. Not redistributed in this public repo;
+# supply your own dump locally.
+source/
+*.bin
+*.bix
+*.uImage
+*.squashfs
+*.zip
+
+# Local config — holds QGENIE_SECRET recovered from your own firmware (blank template in .env.example)
+.env
+
+# Local-only ruled-out PC1 probe (transcribed from an unlicensed third-party gist; not tracked)
+tools/pc1.py

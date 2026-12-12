@@ -1,0 +1,12 @@
+# Keep the build context tiny — the Dockerfile needs none of these.
+extracted/
+source/
+*.bin
+*.bix
+*.uImage
+*.squashfs
+*.zip
+**/__pycache__/
+.DS_Store
+.env
+tools/pc1.py
